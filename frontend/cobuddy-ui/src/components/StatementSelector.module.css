@@ -1,0 +1,58 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.5rem;
+  background: #1e293b;
+  color: white;
+  gap: 1rem;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #f8fafc;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.select {
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #475569;
+  background: #334155;
+  color: white;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.uploadBtn {
+  padding: 0.35rem 1rem;
+  border-radius: 6px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-size: 0.875rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.uploadBtn:hover { background: #1d4ed8; }
+
+.deleteBtn {
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #ef4444;
+  background: transparent;
+  color: #ef4444;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.deleteBtn:hover { background: #fef2f2; }

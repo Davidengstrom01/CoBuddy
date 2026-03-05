@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc:*)",
+      "Bash(dotnet build:*)",
+      "Bash(curl:*)",
+      "Bash(npm run:*)",
+      "Bash(dotnet ef:*)"
+    ]
+  }
+}

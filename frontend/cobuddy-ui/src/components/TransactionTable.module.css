@@ -1,0 +1,83 @@
+.container { margin-top: 1rem; }
+
+.loading { padding: 2rem; text-align: center; color: #666; }
+
+.toolbar {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.search {
+  flex: 1;
+  min-width: 180px;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.875rem;
+}
+
+.select {
+  padding: 0.4rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  background: white;
+}
+
+.count { font-size: 0.8rem; color: #6b7280; white-space: nowrap; }
+
+.section { margin-bottom: 1.5rem; border: 1px solid #e5e7eb; border-radius: 8px; overflow: hidden; }
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1rem;
+  background: #f9fafb;
+  cursor: pointer;
+  user-select: none;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.sectionHeader:hover { background: #f3f4f6; }
+
+.chevron { font-size: 0.7rem; color: #6b7280; }
+.sectionName { font-weight: 600; font-size: 0.95rem; flex: 1; }
+.sectionTotal { font-weight: 600; color: #1f2937; }
+.sectionCount { font-size: 0.8rem; color: #6b7280; }
+
+.table { width: 100%; border-collapse: collapse; }
+
+.table th {
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  font-size: 0.75rem;
+  color: #6b7280;
+  background: #fafafa;
+  border-bottom: 1px solid #e5e7eb;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.table td {
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid #f3f4f6;
+  font-size: 0.875rem;
+  vertical-align: middle;
+}
+
+.table tbody tr:last-child td { border-bottom: none; }
+.table tbody tr:hover { background: #f9fafb; }
+
+.date { color: #6b7280; white-space: nowrap; }
+.right { text-align: right; font-variant-numeric: tabular-nums; }
+
+.desc { display: block; }
+.foreign { display: block; font-size: 0.75rem; color: #6b7280; }
+
+.commonSection { border-top: 3px solid #16a34a; }
+.split { font-size: 0.78rem; color: #16a34a; font-weight: 500; margin-left: 0.5rem; }
